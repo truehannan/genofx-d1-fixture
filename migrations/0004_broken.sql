@@ -1,1 +1,1 @@
-ALTER TABLE table_that_does_not_exist ADD COLUMN x TEXT;
+ALTER TABLE notes ADD COLUMN pinned INTEGER DEFAULT 0;
